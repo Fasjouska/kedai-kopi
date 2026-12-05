@@ -1,0 +1,9 @@
+# Compiled binaries & object files
+*.exe
+*.o
+*.obj
+*.out
+
+# Build & legacy output folders
+build/
+output/

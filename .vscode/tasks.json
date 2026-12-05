@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "type": "shell",
+      "label": "Build Menengah Coffee",
+      "command": "C:/msys64/ucrt64/bin/g++.exe",
+      "args": [
+        "-std=c++17",
+        "-g",
+        "main.cpp",
+        "utils/utils.cpp",
+        "credentials/credentials.cpp",
+        "products/products.cpp",
+        "ingredients/ingredients.cpp",
+        "members/members.cpp",
+        "employees/employees.cpp",
+        "cashflow/cashflow.cpp",
+        "transactions/transactions.cpp",
+        "online_orders/online_orders.cpp",
+        "-o",
+        "${workspaceFolder}/menengah_coffee.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+1|Kopi Susu 2 Sisi (Iced)|Signature|20000|49
+2|Kopi Susu Gula Aren (Iced)|Signature|22000|50
+3|Kopi Magic Vanilla (Iced)|Signature|23000|50
+4|Butterscotch Society (Iced)|Signature|26000|50
+5|Tubruk (Hot)|Coffee|10000|50
+6|Filter Coffee (Iced)|Coffee|22000|50
+7|Black Americano (Iced)|Coffee|18000|50
+8|Berry Americano (Iced)|Coffee|20000|50
+9|Lemon Americano (Iced)|Coffee|23000|50
+10|Espresso (Hot)|Coffee|16000|50
+11|On The Rock (Iced)|Coffee|18000|50
+12|Caffe Latte (Hot)|Coffee|22000|50
+13|Cappuccino (Hot)|Coffee|22000|50
+14|Iced Latte|Coffee|21000|50
+15|Matcha Kyoto (Hot)|Non Coffee|25000|50
+16|Matcha Kyoto (Iced)|Non Coffee|25000|50
+17|Matcha Berry Bliss (Iced)|Non Coffee|25000|50
+18|Cokelat Bali Nismara (Iced)|Non Coffee|24000|50
+19|Sugus Iced|Non Coffee|20000|50
+20|Sugus Iced Ice Cream|Non Coffee|23000|50
+21|Vanilla Signature (Iced)|Non Coffee|20000|50
+22|Strawberry Jam (Iced)|Non Coffee|19000|50
+23|Strawberry Jam Ice Cream (Iced)|Non Coffee|22000|50
+24|Extra Shot Coffee|Additional|5000|50
+25|Extra Ice 1 Glass|Additional|2000|50
+26|Mineral Water|Additional|4000|50
+27|Lemon Tea (Hot)|Tea Series|15000|50
+28|Lemon Tea (Iced)|Tea Series|15000|50
+29|Raspberry Hibiscus (Iced)|Tea Series|14000|50
+30|Tea Malabar (Hot)|Tea Series|12000|50
+31|Tea Malabar (Iced)|Tea Series|12000|50
+32|Pure Tea (Hot)|Tea Series|10000|50
+33|Pure Tea (Iced)|Tea Series|10000|50
+34|Telur|Other|5000|50
+35|Mix Platter|Snack|25000|50
+36|Kentang Goreng|Snack|20000|50
+37|Singkong Keju|Snack|18000|50
+38|Pisang Cokelat Crispy|Snack|18000|50
+39|Dimsum Original|Food|18000|50
+40|Dimsum Chili Oil|Food|21000|50
+41|Dimsum Lumer|Food|21000|48
+42|Baso Aci|Food|17000|50
+43|Indomie Rebus/Goreng|Food|10000|50
+44|Indomie Double|Food|15000|48
